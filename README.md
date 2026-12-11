@@ -2,15 +2,13 @@
 
 **AI workflow and validation analyst · energy and power-electronics engineering**
 
-I work on the practical layer between human decision-making and advanced AI systems: LLM-output validation, human-in-the-loop control, multi-model cross-checking, auditability and provenance. I also design and build energy and power-electronics systems in my own workshop.
-
-Most documents are available in both Hungarian and English.
-
 ## Featured case study
 
 [Two rival AI systems, one Gmail drafts folder (Hungarian case study)](https://github.com/hyperbetteri/AI-Workflow-Validation-Portfolio/blob/main/00_GMAIL_DRAFT_CROSS_VENDOR_COLLABORATION/README.md)
 
+I work on the practical layer between human decision-making and advanced AI systems: LLM-output validation, human-in-the-loop control, multi-model cross-checking, auditability and provenance. I also design and build energy and power-electronics systems in my own workshop.
 
+Most documents are available in both Hungarian and English.
 
 ## AI validation
 
