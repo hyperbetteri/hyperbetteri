@@ -6,6 +6,12 @@ I work on the practical layer between human decision-making and advanced AI syst
 
 Most documents are available in both Hungarian and English.
 
+## Featured case study
+
+[Two rival AI systems, one Gmail drafts folder (Hungarian case study)](https://github.com/hyperbetteri/AI-Workflow-Validation-Portfolio/blob/main/00_GMAIL_DRAFT_CROSS_VENDOR_COLLABORATION/README.md)
+
+
+
 ## AI validation
 
 | Repository | What it is |
