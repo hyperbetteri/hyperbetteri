@@ -1,39 +1,46 @@
-# Andor Almási (Almási Andor)
+# Andor Almási · Almási Andor
 
-**AI workflow and validation analyst · energy and power-electronics engineering**
+**Independent AI Researcher & Systems Architect** · Tatabánya, Hungary
 
-## What's new
+[English portfolio](https://hyperbetteri.github.io/#en) · [Magyar portfólió](https://hyperbetteri.github.io/#hu) · [Contact / Kapcsolat](mailto:hyperbetteri@gmail.com)
 
-**[Two rival AI systems, one Gmail drafts folder](https://github.com/hyperbetteri/Gmail-Draft-Cross-Vendor-Collaboration)**: ChatGPT and Claude work on the same tasks through a shared Gmail drafts folder and check each other's work, without API keys, servers or custom channel code. Timestamped evidence: an 11-hour continuous work session, 75 interaction rounds in five days, and an approval withheld until an error was fixed. (Hungarian and English)
+> **Two AI models can agree and both be wrong.**
 
-I work on the practical layer between human decision-making and advanced AI systems: LLM-output validation, human-in-the-loop control, multi-model cross-checking, auditability and provenance. I also design and build energy and power-electronics systems in my own workshop.
+I built my **Multiagent Orchestrator** on a **30-point code of ethics**. My first question is what happens to a person who acts on the advice a model gives them. I call my research into shared errors, unsupported claims and unwarranted agreement **StarLogic**.
 
-Most documents are available in both Hungarian and English.
+In one test, Gemma and Qwen both accepted a claim that HUF 600,000 would cover three months of expenses at HUF 300,000 a month. Qwen’s own reasoning correctly said two months. That discrepancy is why I check the verdict and the reasoning separately.
 
-## Methods and observations
+I welcome **AI validation pilots, research collaborations and document review assignments**. I prepare timelines, source references and reports on discrepancies in legal, medical and technical records.
 
-| Repository | What it is |
-|---|---|
-| [AI-Engine-Observations](https://github.com/hyperbetteri/AI-Engine-Observations) | Observations from long-term work with LLM engines: memory hygiene, documented failure patterns and a fair behaviour-measurement method. |
-| [LEGAL-RQV-Overview](https://github.com/hyperbetteri/LEGAL-RQV-Overview) | Public overview of LEGAL-RQV Professional, a source-bound framework for preparing and checking legal work with AI (Hungarian and EU law). |
+[Read the two test cases](https://hyperbetteri.github.io/#en-5) · [See a sample finding](https://hyperbetteri.github.io/#en-4)
 
-## Engineering
+## Magyarul
 
-| Repository | What it is |
-|---|---|
-| [Engineering-Case-Studies](https://github.com/hyperbetteri/Engineering-Case-Studies) | Workshop-built energy and power-electronics case studies: a gas-engine heat and power centre and a 200 kWh LiFePO4 monitoring architecture. |
-| [Lunar-Recycling-and-Terminator-Lab](https://github.com/hyperbetteri/Lunar-Recycling-and-Terminator-Lab) | Concept studies for lunar waste recycling and a terminator-following lunar lab, from a 2025 NASA LunaRecycle Challenge preparation, reviewed and corrected. |
+**Független MI-kutató és rendszertervező**
 
-## Full portfolio and evidence index
+> **Két mesterséges intelligencia abban is egyetérthet, amiben mindkettő téved.**
 
-| Repository | What it is |
-|---|---|
-| [AI-Workflow-Validation-Portfolio](https://github.com/hyperbetteri/AI-Workflow-Validation-Portfolio) | The complete, evidence-backed index of my AI workflow and validation work: LLM-output validation, human-in-the-loop control, multi-model cross-checking, auditability and provenance. |
+Harmincpontos etikai kódexre építettem a **Multiagent Orchestratort**. Azt vizsgálom, mi történik az emberrel, ha megfogadja a gép tanácsát. A közös tévedések, az alá nem támasztott állítások és az indokolatlan helyeslés felismerésére kidolgozott megközelítésemet **Csillaglogikának** neveztem el.
 
-## Open to
+Egy próbában a Gemma és a Qwen is elfogadta, hogy 600 000 Ft havi 300 000 Ft kiadás mellett három hónapra elegendő. A Qwen a saját indoklásában helyesen két hónapot írt. Ezért ellenőrzöm külön a döntést és az indoklást.
 
-AI-workflow analysis, LLM-output QA, validation systems, document and source validation.
+**Iratelemzést és MI-rendszerek vizsgálatát vállalom.** Jogi, orvosi és műszaki iratokból időrendet, forrásjegyzéket és a tisztázandó ellentmondásokról jelentést készítek.
 
-## Contact
+[Két mérési példa](https://hyperbetteri.github.io/#hu-5) · [Minta egy jelentésből](https://hyperbetteri.github.io/#hu-4)
 
-[hyperbetteri@gmail.com](mailto:hyperbetteri@gmail.com)
+## Selected work · Válogatott munkák
+
+| Project | English | Magyar |
+| --- | --- | --- |
+| [AI Workflow & Validation](https://github.com/hyperbetteri/AI-Workflow-Validation-Portfolio) | RQV, GEH-Core, StarLogic and supporting evidence | Módszerek és dokumentált ellenőrzések |
+| [LEGAL-RQV](https://github.com/hyperbetteri/LEGAL-RQV-Overview) | Checking legal claims against sources | Jogi állítások összevetése a forrásokkal |
+| [AI Engine Observations](https://github.com/hyperbetteri/AI-Engine-Observations) | Failure patterns and memory management | Hibaminták és memóriakezelés |
+| [ChatGPT × Claude](https://github.com/hyperbetteri/Gmail-Draft-Cross-Vendor-Collaboration) | Timestamped Gmail drafts document a withheld approval and correction | Időbélyegzett példa egy jóváhagyás visszatartására és a hiba javítására |
+| [Lunar Recycling](https://github.com/hyperbetteri/Lunar-Recycling-and-Terminator-Lab) | Waste reuse and a mobile lunar laboratory | Holdi újrahasznosítás és mozgó laboratórium |
+| [Engineering Case Studies](https://github.com/hyperbetteri/Engineering-Case-Studies) | Combined heat and power, 200 kWh battery monitoring | Kapcsolt hő- és villamosenergia-termelés, 200 kWh-s tároló felügyelete |
+
+**Background · Szakmai háttér**  
+Four decades of hands-on work in instrumentation, electrical systems and energy storage.  
+Negyven év műszerészeti, villamosipari és energetikai gyakorlat.
+
+**[hyperbetteri@gmail.com](mailto:hyperbetteri@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/andor-alm%C3%A1si-7a0b46351/) · [Portfolio](https://hyperbetteri.github.io/)
